@@ -5,6 +5,7 @@ const router = Router();
 // https://api.devforces.com/contest?offset=10&page=20
 router.get("/active", (req, res) => {
     const {offset, page} = req.query;
+    
 
 })
 
@@ -15,6 +16,7 @@ router.get("/finished", (req, res) => {
 // return all the sub challenges and their start times.
 router.get("/:contestId", (req, res) => {
     const contestId = req.params.contestId
+
 
 })
 
